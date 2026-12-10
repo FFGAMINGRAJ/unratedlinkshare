@@ -56,27 +56,22 @@ async def autoapprove(client, message: ChatJoinRequest):
 
     try:
         await client.approve_chat_join_request(chat_id=chat.id, user_id=user.id)
-    except Exception as e:
-        print(f"Failed to approve {user.id} in {chat.id}: {e}")
-        return
-    
-    if APPROVED == "on":
-        try:
-            invite_link = await client.export_chat_invite_link(chat.id)
-
-            buttons = [
-                [InlineKeyboardButton(f'• ᴊᴏɪɴ {chat.title} •', url=invite_link)]
-                ]
-                
-            markup = InlineKeyboardMarkup(buttons)
-            caption = TEXT.format(mention=user.mention, title=chat.title)
-
-            welcome_msg = await client.send_photo(
-                chat_id=user.id,
-                photo=START_PIC,
-                caption=caption,
-                reply_markup=markup
-            )
+            
+                if APPROVED == "on":
+                        invite_link = await client.export_chat_invite_link(chat.id)
+                                buttons = [
+                                            [InlineKeyboardButton('• ᴊᴏɪɴ ᴍʏ ᴜᴘᴅᴀᴛᴇs •', url='https://t.me/Shadow_AnimeX')],
+                                                        [InlineKeyboardButton(f'• ᴊᴏɪɴ {chat.title} •', url=invite_link)]
+                                                                ]
+                                                                        markup = InlineKeyboardMarkup(buttons)
+                                                                                caption = f"<b>ʜᴇʏ {user.mention()},\n\n<blockquote> ʏᴏᴜʀ ʀᴇǫᴜᴇsᴛ ᴛᴏ ᴊᴏɪɴ _{chat.title} ʜᴀs ʙᴇᴇɴ ᴀᴘᴘʀᴏᴠᴇᴅ.</blockquote> </b>"
+                                                                                        
+                                                                                                await client.send_photo(
+                                                                                                            chat_id=user.id,
+                                                                                                                        photo='https://telegra.ph/file/f3d3aff9ec422158feb05-d2180e3665e0ac4d32.jpg',
+                                                                                                                                    caption=caption,
+                                                                                                                                                reply_markup=markup
+                                                                                                                                                        )
             # Keep the approval photo visible for 5 minutes, then delete it.
             asyncio.create_task(delete_after_delay(welcome_msg, 300))
         except Exception as e:
