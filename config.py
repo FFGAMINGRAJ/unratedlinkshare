@@ -48,12 +48,10 @@ ABOUT_TXT = """<b>›› ᴄᴏᴍᴍᴜɴɪᴛʏ: @Shadow_AnimeX</b>
 ├›› ᴅᴇᴠᴇʟᴏᴘᴇʀ: @Rz_Anime_Group
 ╰━━━━━━━━━━━━━━━━━━━━━</b></blockquote>""" 
 
-CHANNELS_TXT = """<b>›› ᴏғғɪᴄɪᴀʟ ᴄʜᴀɴɴᴇʟs:
-<blockquote>╭━━━━━━━━━━━━━━━━━━━━━
-├›› ᴜᴘᴅᴀᴛᴇs: @Shadow_AnimeX
-├›› sᴜᴘᴘᴏʀᴛ: @Shadow_Zone_Network
-├›› ᴅᴇᴠᴇʟᴏᴘᴇʀ: @Rz_Anime_Group
-╰━━━━━━━━━━━━━━━━━━━━━</blockquote></b>"""
+CHANNELS_TXT = """<b>›› ᴀɴɪᴍᴇ ᴄʜᴀɴɴᴇʟ: <a href='https://t.me/Shadow_AnimeX'>sʜᴀᴅᴏᴡ ᴀɴɪᴍᴇ</a>
+<blockquote expandable>›› ᴍᴏᴠɪᴇs: <a href='https://t.me/+bsUOyWoWles0ZmJl'>sʜᴀᴅᴏᴡ ᴍᴏᴠɪᴇ</a>
+›› sᴜᴘᴘᴏʀᴛ ᴄʜᴀɴɴᴇʟs: <a href='https://t.me/Shadow_Zone_Network'>sᴜᴘᴘᴏʀᴛ</a>
+›› ᴅᴇᴠᴇʟᴏᴘᴇʀ: @Rz_Anime_Group</b></blockquote>"""
 
 #--- ---- ---- --- --- --- - -- -  - - - - - - - - - - - --  - -
 # Default
