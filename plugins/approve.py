@@ -54,7 +54,7 @@ async def autoapprove(client, message: ChatJoinRequest):
         # Catch all exceptions so missing permissions or other errors don't halt approval
         print(f"Error checking chat member status for user {user.id} in chat {chat.id}: {e}. Proceeding with approval.")
 
-    try:
+try:
         await client.approve_chat_join_request(chat_id=chat.id, user_id=user.id)
             except Exception as e:
                     print(f"Failed to approve {user.id} in {chat.id}: {e}")
